@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#171715">
+    <meta name="description" content="Contact Papa's Pitzz in Acton W3 or NW10.">
+    <title>Contact | Papa's Pitzz</title>
+    <link rel="icon" type="image/png" href="assets/papas-pitzz-logo.png">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js?v=20261105" defer></script>
+  </head>
+  <body data-page="contact">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Papa's Pitzz home"><img id="brand-logo" src="assets/papas-pitzz-logo.png" alt="" hidden><span>Papa's Pitzz</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="menu.html#drinks">Drinks</a><a href="allergens.html">Allergens</a><a class="current" href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <label class="branch-picker"><span>Branch</span><select id="branch-select" aria-label="Choose your branch"><option value="">Choose branch</option><option value="w3">W3 · Acton</option><option value="nw10">NW10</option></select></label>
+        <button class="basket-launch" type="button" data-open-basket aria-label="Open basket, 0 items"><span>Basket</span><span class="basket-count" data-basket-count>0</span></button>
+      </div>
+    </header>
+    <main class="contact-page page-wrap">
+      <div class="page-heading contact-heading">
+        <p class="eyebrow">Two local branches</p>
+        <h1>Talk to us<span class="heading-period">.</span></h1>
+        <p>Call the branch you need. Map links are not included until the locations are verified.</p>
+      </div>
+      <div class="branch-list">
+        <article class="branch-row" id="branch-w3">
+          <p class="branch-index">01 / W3</p>
+          <div><h2>Acton</h2><address>323 Horn Lane,<br>Acton, W3 0BU</address></div>
+          <a class="branch-phone" href="tel:+447404688552">07404 688 552 <span aria-hidden="true">↗</span></a>
+          <p class="map-pending">Map link pending location verification</p>
+        </article>
+        <article class="branch-row" id="branch-nw10">
+          <p class="branch-index">02 / NW10</p>
+          <div><h2>Standard Road</h2><address>Standard Road,<br>London, NW10 6EU</address></div>
+          <a class="branch-phone" href="tel:+447359977986">07359 977 986 <span aria-hidden="true">↗</span></a>
+          <p class="map-pending">Map link pending location verification</p>
+        </article>
+      </div>
+    </main>
+    <footer class="site-footer"><div class="page-wrap footer-inner"><a class="footer-brand" href="index.html">Papa's Pitzz</a><p>Halal Swedish-style pizza takeaway · NW10 + W3</p><div><a href="allergens.html">Allergens</a><a href="menu.html">Menu</a></div></div></footer>
+  </body>
+</html>

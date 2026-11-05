@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#171715">
+    <meta name="description" content="Browse Papa's Pitzz menu for NW10 and W3.">
+    <title>Menu | Papa's Pitzz</title>
+    <link rel="icon" type="image/png" href="assets/papas-pitzz-logo.png">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js?v=20261105" defer></script>
+  </head>
+  <body data-page="menu">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Papa's Pitzz home"><img id="brand-logo" src="assets/papas-pitzz-logo.png" alt="" hidden><span>Papa's Pitzz</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a class="current" href="menu.html" aria-current="page">Menu</a><a href="#drinks">Drinks</a><a href="allergens.html">Allergens</a><a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <label class="branch-picker"><span>Branch</span><select id="branch-select" aria-label="Choose your branch"><option value="">Choose branch</option><option value="w3">W3 · Acton</option><option value="nw10">NW10</option></select></label>
+        <button class="basket-launch" type="button" data-open-basket aria-label="Open basket, 0 items"><span>Basket</span><span class="basket-count" data-basket-count>0</span></button>
+      </div>
+    </header>
+    <main>
+      <section class="page-heading page-wrap">
+        <p class="eyebrow">Papa's Pitzz · NW10 + W3</p>
+        <h1>The menu<span class="heading-period">.</span></h1>
+        <p>Browse the menu transcribed from the supplied board. Choose a size or portion where shown.</p>
+      </section>
+      <nav class="category-nav" aria-label="Menu categories">
+        <div class="category-nav-inner page-wrap" id="category-nav"></div>
+      </nav>
+      <div class="menu-sections page-wrap" id="menu-sections"></div>
+      <p class="menu-note page-wrap">Prices and item names are transcribed from the supplied board. Confirm unclear descriptions and options with the shop. Allergen and dietary information has not been supplied.</p>
+    </main>
+    <footer class="site-footer"><div class="page-wrap footer-inner"><a class="footer-brand" href="index.html">Papa's Pitzz</a><p>Halal Swedish-style pizza takeaway · NW10 + W3</p><div><a href="allergens.html">Allergens</a><a href="contact.html">Contact</a></div></div></footer>
+  </body>
+</html>
