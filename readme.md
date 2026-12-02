@@ -35,3 +35,6 @@ Before enabling real online orders, the business needs to confirm:
 ## Menu data
 
 Menu data is in the `categories` array in `app.js`. Fixed-price items use a numeric `price`; items with sizes or portions use `optionLabel` and an `options` array. Keep unknown dietary and allergen details unclaimed until verified.
+## Current status: site now served from Lovable
+
+papas-pitzz.com now proxies every request to the new Lovable app at <https://papas-pitzz-franchise-builder.lovable.app> (see `netlify.toml`). New Lovable publishes go live automatically. The static files in this repo are no longer served and are kept only for reference until the Lovable source is moved into this repository.

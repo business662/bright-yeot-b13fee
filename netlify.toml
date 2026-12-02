@@ -1,3 +1,12 @@
-# Papa's Pitzz is a dependency-free static site: no build step, publish the repo root.
+# papas-pitzz.com now serves the new Papa's Pitzz app built in Lovable.
+# Every request (pages, assets and the app's server functions) is proxied to the
+# published Lovable app, so each new Lovable publish goes live here automatically.
+# The old static HTML files in this repo are kept for reference but are no longer served.
 [build]
   publish = "."
+
+[[redirects]]
+  from = "/*"
+  to = "https://papas-pitzz-franchise-builder.lovable.app/:splat"
+  status = 200
+  force = true
